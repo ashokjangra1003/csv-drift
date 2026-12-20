@@ -1,0 +1,4 @@
+{
+  "old": "sku,stock,price",
+  "new": "price,stock,cost"
+}

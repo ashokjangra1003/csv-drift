@@ -1,0 +1,8 @@
+/csv-drift
+/csv-drift.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
